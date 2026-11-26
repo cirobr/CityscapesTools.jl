@@ -58,7 +58,7 @@ function encode_labels(mask::AbstractArray{Int16})
 end
 
 
-class_numbers = vcat(0:18, 255)
+class_numbers = vcat(0:18)
 
 class_names = [
     "road",            # 0
@@ -80,7 +80,6 @@ class_names = [
     "train",           # 16
     "motorcycle",      # 17
     "bicycle",         # 18
-    "void",            # 255
 ]
 
 dict_numbers = Dict(zip(class_numbers, class_names))

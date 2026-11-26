@@ -1,6 +1,6 @@
 name = "CityscapesTools"
 uuid = "7aa32081-0796-429e-9676-ba41439c2b47"
-version = "0.0.1"
+version = "0.0.2"
 authors = ["Ciro B Rosa <ciro.rosa@alumni.usp.br>"]
 
 [deps]
